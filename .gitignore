@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+.localized
+__MACOSX/
+.AppleDouble
+.LSOverride
+Icon[]
+
+# Lua
+luac.out
+*.luac
+*.pyc
+*.pyo
